@@ -1,0 +1,16 @@
+[project]
+name = "realtime-cartpole"
+version = "0.1.0"
+description = "Can an LLM play CartPole in real time? Benchmarking inference latency vs game performance."
+requires-python = ">=3.11"
+dependencies = [
+    "gymnasium>=1.0",
+    "httpx>=0.27",
+    "pillow>=10.0",
+    "pygame>=2.5",
+    "moviepy>=2.0",
+]
+
+[project.optional-dependencies]
+local = ["llama-cpp-python"]
+nn = ["torch"]
