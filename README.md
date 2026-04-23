@@ -7,11 +7,9 @@ Core result:
 - **Local pretrained Gemma 3 1B** got close with prompt engineering.
 - **SFT on synthetic data** made the same 1B model solve CartPole perfectly.
 
-Placeholder links (to fill after publishing):
-- **GitHub repo:** TODO
-- **Blog post:** TODO
+This repo contains only the code and minimal reproduction docs.
 
-This repo contains only the code and minimal reproduction docs — not the long-form writeup/draft.
+If you're looking for the narrative writeup, that's kept separately from the repo.
 
 ## What is in here?
 
@@ -60,6 +58,13 @@ The final fine-tuned model used in the post is:
 - `models/gemma3-1b-cartpole-sft-v2-f16.gguf`
 
 You can regenerate it using `train_sft_gemma3_1b.py` and a GGUF conversion step.
+
+### Groq API key
+
+`04_groq_llm.py` and `benchmark_groq.py` use `GROQ_API_KEY` from the environment by default.
+If it isn't set, they fall back to 1Password CLI.
+
+Free tier at [console.groq.com](https://console.groq.com).
 
 ## Reproduce the main results
 
@@ -126,5 +131,4 @@ The writeup documents the exact training setup and results.
 ## Notes
 
 - The repo focuses on **reproducing the main findings**, not preserving every exploratory script.
-- Some ignored Docker/root-owned cache directories may still exist on disk from experimentation, but they are excluded by `.gitignore` and not relevant to the repo contents.
 - CartPole here uses the standard Gymnasium environment with a custom real-time loop. It is not a forked custom environment.

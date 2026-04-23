@@ -8,8 +8,8 @@ Usage:
   python benchmark_groq.py latency        # 50-call latency profile on best models
   python benchmark_groq.py prompts        # Compare prompt strategies
 
-Requires GROQ_API_KEY in 1Password (op://Agent/GROQ_API_KEY/credential)
-or set GROQ_API_KEY environment variable.
+Requires `GROQ_API_KEY` as an environment variable.
+If unset, the script falls back to reading the key via 1Password CLI.
 """
 
 import os
