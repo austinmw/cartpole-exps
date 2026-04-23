@@ -1,4 +1,4 @@
-# Real-Time CartPole with LLM Policy Networks
+# CartPole Experiments with LLMs
 
 A small, reproducible repo for the CartPole experiments described in the accompanying post.
 
